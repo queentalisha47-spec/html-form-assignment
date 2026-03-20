@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ubuntu Opinion Form</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="form-container">
+    <h2>Ubuntu Opinion Form</h2>
+
+    <form>
+
+        <label>First Name:</label>
+        <input type="text" name="first_name" required>
+
+        <label>Last Name:</label>
+        <input type="text" name="last_name" required>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required>
+
+        <label>Gender:</label>
+        <div class="gender">
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+        </div>
+
+        <label>Your Opinion on Ubuntu:</label>
+        <textarea rows="4" placeholder="Share your thoughts..."></textarea>
+
+    
+        <div class="buttons">
+            <button type="submit" class="submit-btn">Submit</button>
+            <button type="reset" class="clear-btn">Clear</button>
+            <button type="button" class="cancel-btn" onclick="window.location.href='#';">Cancel</button>
+        </div>
+
+    </form>
+</div>
+
+</body>
+</html>
